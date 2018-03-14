@@ -97,3 +97,6 @@ Images:
 
 after writing testcases the output is like 
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/6.PNG)
+
+Karma config file code 
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/7.PNG)
