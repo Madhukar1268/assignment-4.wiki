@@ -86,3 +86,6 @@ Images:
 ## First page
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/2.PNG)
 
+## Output of first webservice
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/3.PNG)
+
