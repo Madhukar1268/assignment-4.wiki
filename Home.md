@@ -89,3 +89,5 @@ Images:
 ## Output of first webservice
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/3.PNG)
 
+## Output of second webservice
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/4.PNG)
