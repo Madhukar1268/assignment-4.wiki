@@ -109,3 +109,6 @@ Testcases.js code
 
 ##  Yslow grading
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/yslow%20grade.PNG)
+
+##  yslow statistics
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/yslow%20statistics.PNG)
