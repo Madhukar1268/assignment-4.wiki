@@ -100,3 +100,6 @@ after writing testcases the output is like
 
 Karma config file code 
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/7.PNG)
+
+Testscript.js code
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/8.PNG)
