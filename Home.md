@@ -103,3 +103,6 @@ Karma config file code
 
 Testscript.js code
 ![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/8.PNG)
+
+Testcases.js code
+![](https://github.com/Madhukar1268/assignment-4/blob/master/documentation/9.PNG)
